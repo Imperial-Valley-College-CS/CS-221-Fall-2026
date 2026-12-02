@@ -22,7 +22,8 @@ public class AppMoveWithMouse extends Application
    @Override
    public void start(Stage stage)
    {
-      scene.setOnMouseDragged(handleMouse);       //makes mouse alive
+      //scene.setOnMouseDragged(handleMouse);       //makes mouse alive
+      scene.setOnMouseClicked(handleMouse);       //makes mouse alive
       stage.setScene( scene );
       stage.show();
    }
@@ -36,8 +37,8 @@ public class AppMoveWithMouse extends Application
          double x = event.getX();
          double y = event.getY();
          gc.setFill( Color.WHITE );
-         gc.fillRoundRect(x,y,10,10,9,9);
-         //gc.drawImage(image, x, y, 50, 50); 
+         //gc.fillRoundRect(x,y,10,10,9,9);
+         gc.drawImage(image, x, y, 100, 100); 
       }
    }
 }
